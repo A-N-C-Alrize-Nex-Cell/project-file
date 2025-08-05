@@ -1,16 +1,16 @@
 import React, { useState, useMemo } from 'react';
 
 const allImages = [
-  { id: 1, src: 'src/assets/img1.jpg', category: 'content', aspect: 'square' },
-  { id: 2, src: 'src/assets/web_show_1.png', category: 'web-reach', aspect: 'landscape' },
-  { id: 3, src: 'src/assets/img3.jpg', category: 'content', aspect: 'landscape' },
-  { id: 4, src: 'src/assets/web_show_2.png', category: 'web-reach', aspect: 'landscape' },
-  { id: 5, src: 'src/assets/img5.jpg', category: 'content', aspect: 'square' },
-  { id: 6, src: 'src/assets/web_show_3.png', category: 'web-reach', aspect: 'landscape' },
-  { id: 7, src: 'src/assets/img7.png', category: 'content', aspect: 'square' },
-  { id: 8, src: 'src/assets/img8.jpg', category: 'content', aspect: 'landscape' },
-  { id: 9, src: 'src/assets/web_show_4.png', category: 'web-reach', aspect: 'square' },
-  { id: 10, src: 'src/assets/web_show_5.png', category: 'web-reach', aspect: 'landscape' },
+  { id: 1, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401229/img1_zkic8z.jpg', category: 'content', aspect: 'square' },
+  { id: 2, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401234/web_show_1_vexh0f.png', category: 'web-reach', aspect: 'landscape' },
+  { id: 3, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401230/img3_adst86.jpg', category: 'content', aspect: 'landscape' },
+  { id: 4, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401230/web_show_2_xjn8bp.png', category: 'web-reach', aspect: 'landscape' },
+  { id: 5, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401233/img5_vpoayo.jpg', category: 'content', aspect: 'square' },
+  { id: 6, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401233/web_show_3_xczlvj.png', category: 'web-reach', aspect: 'landscape' },
+  { id: 7, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401685/img7_gnuqbz.jpg', category: 'content', aspect: 'square' },
+  { id: 8, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401233/img8_jl1enh.jpg', category: 'content', aspect: 'landscape' },
+  { id: 9, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401231/web_show_4_qm47ko.png', category: 'web-reach', aspect: 'square' },
+  { id: 10, src: 'https://res.cloudinary.com/dazuynz1x/image/upload/v1754401232/web_show_5_szylo4.png', category: 'web-reach', aspect: 'landscape' },
 ];
 
 // Shuffle helper
@@ -43,7 +43,7 @@ function Showcase() {
           Driven Project<br />Showcase
         </p>
         <div className="flex justify-center my-5">
-          <img src="src/assets/mobile2.jpg" alt="Mobile" className="w-[200px] sm:w-[300px] rounded-xl" />
+          <img src="https://res.cloudinary.com/dazuynz1x/image/upload/v1754401234/mobile2_rwukxi.jpg" alt="Mobile" className="w-[200px] sm:w-[300px] rounded-xl" />
         </div>
       </div>
 
