@@ -1,0 +1,37 @@
+/* Image zoom on hover */
+.zoom-img {
+  transition: transform 0.4s ease;
+}
+.zoom-img:hover {
+  transform: scale(1.04);
+}
+
+/* Maintain image aspect ratios */
+.ratio-container.landscape {
+  aspect-ratio: 16/9;
+}
+.ratio-container.square {
+  aspect-ratio: 1/1;
+}
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Custom marquee effect */
+.custom-marquee {
+  display: flex;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: marquee 15s linear infinite;
+}
+.marquee-content {
+  padding-right: 2rem;
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
